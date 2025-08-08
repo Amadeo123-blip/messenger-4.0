@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prosty czat z głosówką</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header><h1>Prosty czat</h1></header>
+    <main>
+      <div id="chat-box" class="chat-box"></div>
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="message-input" placeholder="Napisz wiadomość..." autocomplete="off" required />
+        <button type="submit" title="Wyślij wiadomość">✉️</button>
+        <button type="button" id="record-btn" title="Nagraj wiadomość">🎤</button>
+      </form>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
